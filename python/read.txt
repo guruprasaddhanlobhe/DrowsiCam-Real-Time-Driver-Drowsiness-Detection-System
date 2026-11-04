@@ -3,7 +3,7 @@ Install Python 3.9.5
 pip install dlib-19.22.1-cp39-cp39-win_amd64.whl
 
 pip install below
-numpy
+numpy 1.23.5
 opencv-python
 imutils
 
